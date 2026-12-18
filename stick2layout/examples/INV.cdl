@@ -1,0 +1,4 @@
+.SUBCKT INV A Y VDD GND
+Mn1 Y A GND GND nmos_vtg W=90n L=50n
+Mp1 Y A VDD VDD pmos_vtg W=145n L=50n
+.ENDS INV

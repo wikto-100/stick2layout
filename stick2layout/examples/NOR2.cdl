@@ -1,0 +1,6 @@
+.SUBCKT NOR2 A B Y VDD GND
+Mn1 GND A Y GND nmos_vtg W=90n L=50n
+Mp1 Y A _X VDD pmos_vtg W=145n L=50n
+Mn2 Y B GND GND nmos_vtg W=90n L=50n
+Mp2 _X B VDD VDD pmos_vtg W=145n L=50n
+.ENDS NOR2

@@ -1,0 +1,12 @@
+# Environment created by run.sh
+.venv/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Build outputs written next to projects
+*.il
+*.gds
+*.lyrdb
+*.extracted.spice
+*.report.json

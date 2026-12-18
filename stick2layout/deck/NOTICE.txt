@@ -1,0 +1,22 @@
+Bundled KLayout rule checks
+===========================
+
+FreePDK45_drc.py comes from OpenROAD-flow-scripts, based on
+FreePDK45_for_KLayout. Its upstream header specifies GNU GPL version 3.
+See LICENSE in the repository root.
+https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/blob/master/flow/platforms/nangate45/drc/FreePDK45_drc.py
+https://github.com/klayoutmatthias/FreePDK45_for_KLayout
+
+klayout_drc.py is the OpenROAD-flow-scripts Python driver. Its BSD
+3-Clause copyright notice, conditions and disclaimer are reproduced in
+LICENSE_BUILD_RUN_SCRIPTS alongside this notice.
+https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/blob/master/flow/util/klayout_drc.py
+https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/blob/master/LICENSE_BUILD_RUN_SCRIPTS
+
+Changes by stick2layout contributors on 2026-12-18
+- FreePDK45_drc.py uses a relative import. Metal1.5 and Metal2.5 check
+  coincident boundary edges after a 45 nm shrink/expand.
+- klayout_drc.py adds a quiet option to suppress progress output.
+
+The additional checks and device extraction in verify.py are separate
+from these upstream files.

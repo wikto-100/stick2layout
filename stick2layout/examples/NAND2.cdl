@@ -1,0 +1,6 @@
+.SUBCKT NAND2 A B VOUT VDD GND
+Mn1 VOUT A _X GND nmos_vtg W=90n L=50n
+Mp1 VDD A VOUT VDD pmos_vtg W=145n L=50n
+Mn2 _X B GND GND nmos_vtg W=90n L=50n
+Mp2 VOUT B VDD VDD pmos_vtg W=145n L=50n
+.ENDS NAND2

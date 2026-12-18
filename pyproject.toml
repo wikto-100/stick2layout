@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stick2layout"
+version = "0.1.0"
+description = "Local MOS-only stick diagram editor and FreePDK45 layout solver"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = [
+    "LICENSE",
+    "stick2layout/deck/NOTICE.txt",
+    "stick2layout/deck/LICENSE_BUILD_RUN_SCRIPTS",
+]
+requires-python = ">=3.11"
+dependencies = ["ortools>=9.15,<10", "klayout>=0.30.14,<0.31"]
+
+[project.optional-dependencies]
+gui = ["PyQt6>=6.6,<7"]
+
+[project.scripts]
+stick2layout = "stick2layout.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["stick2layout*"]
+
+[tool.setuptools.package-data]
+"stick2layout.examples" = ["*.stick.json", "*.cdl"]
